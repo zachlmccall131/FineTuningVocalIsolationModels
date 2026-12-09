@@ -1,0 +1,36 @@
+{
+  "C2_stft_hf4": {
+    "epoch": 0,
+    "weights": "pretrained",
+    "finished": true,
+    "cfg": {
+      "lr": 3e-05,
+      "epochs": 12,
+      "steps_per_epoch": 400,
+      "batch": 2,
+      "val_every": 2,
+      "clip": 5.0,
+      "amp": true,
+      "seed": 0,
+      "lam": 1.0,
+      "alpha": 4.0
+    }
+  },
+  "A_l1_control": {
+    "epoch": 12,
+    "weights": "/content/drive/MyDrive/vocal_isolation/results/03_finetune/A_l1_control/best.pt",
+    "finished": true,
+    "cfg": {
+      "lr": 3e-05,
+      "epochs": 12,
+      "steps_per_epoch": 400,
+      "batch": 2,
+      "val_every": 2,
+      "clip": 5.0,
+      "amp": true,
+      "seed": 0,
+      "lam": 0.0,
+      "alpha": 1.0
+    }
+  }
+}

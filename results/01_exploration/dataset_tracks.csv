@@ -1,0 +1,151 @@
+split,track,duration_s
+train,A Classic Education - NightOwl,171.440181
+train,ANiMAL - Clinic A,238.049116
+train,ANiMAL - Easy Tiger,205.657891
+train,Actions - Devil's Words,196.807687
+train,Actions - South Of The Water,176.80288
+train,Aimee Norwich - Child,189.269433
+train,Alexander Ross - Velvet Curtain,514.488231
+train,Angela Thomas Wade - Milk Cow Blues,211.089297
+train,Atlantis Bound - It Was My Fault For Waiting,268.236599
+train,Auctioneer - Our Future Faces,207.882449
+train,AvaLuna - Waterduct,259.30517
+train,BigTroubles - Phantom,146.935873
+train,Bill Chudziak - Children Of No-one,230.933039
+train,Black Bloc - If You Want Success,398.732154
+train,Celestial Shore - Die For Us,278.673991
+train,Chris Durban - Celebrate,301.785714
+train,Clara Berry And Wooldog - Air Traffic,173.445669
+train,Clara Berry And Wooldog - Stella,195.741973
+train,Cnoc An Tursa - Bannockburn,294.700884
+train,Creepoid - OldTree,302.20771
+train,Dark Ride - Burning Bridges,232.848209
+train,Dreamers Of The Ghetto - Heavy Love,294.986304
+train,Drumtracks - Ghost Bitch,357.093741
+train,Faces On Film - Waiting For Ga,257.632313
+train,Fergessen - Back From The Start,168.745533
+train,Fergessen - The Wind,192.0
+train,Flags - 54,315.343741
+train,Giselle - Moss,201.88839
+train,Grants - PunchDrunk,204.601882
+train,Helado Negro - Mitad Del Mundo,181.85034
+train,Hezekiah Jones - Borrowed Heart,241.578435
+train,Hollow Ground - Left Blind,159.290181
+train,Hop Along - Sister Cities,283.421701
+train,Invisible Familiars - Disturbing Wildlife,218.694195
+train,James May - All Souls Moon,221.044649
+train,James May - Dont Let Go,242.142857
+train,James May - If You Say,258.5
+train,Jay Menon - Through My Eyes,253.357143
+train,Johnny Lokke - Whisper To A Scream,255.517868
+train,"Jokers, Jacks & Kings - Sea Of Leaves",191.651791
+train,Leaf - Come Around,264.580363
+train,Leaf - Wicked,190.821429
+train,Lushlife - Toynbee Suite,628.558005
+train,Matthew Entwistle - Dont You Ever,114.016553
+train,Meaxic - You Listen,412.713515
+train,Music Delta - 80s Rock,36.919728
+train,Music Delta - Beatles,36.373515
+train,Music Delta - Britpop,36.788866
+train,Music Delta - Country1,34.742857
+train,Music Delta - Country2,17.454875
+train,Music Delta - Disco,124.779955
+train,Music Delta - Gospel,75.737302
+train,Music Delta - Grunge,41.85415
+train,Music Delta - Hendrix,19.843946
+train,Music Delta - Punk,28.76254
+train,Music Delta - Reggae,17.462676
+train,Music Delta - Rock,13.091156
+train,Music Delta - Rockabilly,25.949161
+train,Night Panther - Fire,212.9961
+train,North To Alaska - All The Same,248.142857
+train,Patrick Talbot - Set Me Free,289.982132
+train,Phre The Eon - Everybody's Falling Apart,224.419637
+train,Port St Willow - Stay Even,317.014785
+train,Remember December - C U Next Time,242.713469
+train,Secret Mountains - High Horse,355.500408
+train,Skelpolu - Together Alone,326.000023
+train,Snowmine - Curfews,275.194739
+train,Spike Mullings - Mike's Sulking,256.874989
+train,St Vitus - Word Gets Around,247.209819
+train,Steven Clark - Bounty,289.461474
+train,Strand Of Oaks - Spacestation,243.861769
+train,Sweet Lights - You Let Me Down,391.981859
+train,Swinging Steaks - Lost My Way,310.147347
+train,The Districts - Vermont,228.152993
+train,The Long Wait - Back Home To Blue,260.648005
+train,The Scarlet Brand - Les Fleurs Du Mal,303.637347
+train,The So So Glos - Emergency,167.0
+train,The Wrong'Uns - Rothko,202.339274
+train,Tim Taler - Stalker,237.818186
+train,Titanium - Haunted Age,248.288798
+train,Traffic Experiment - Once More (With Feeling),435.262585
+train,Triviul - Dorothy,187.557868
+train,Voelund - Comfort Lives In Belief,210.095238
+train,Wall Of Death - Femme,239.116077
+train,Young Griffo - Blood To Bone,254.583741
+train,Young Griffo - Facade,168.05356
+valid,ANiMAL - Rockshow,165.696417
+valid,Actions - One Minute Smile,163.572109
+valid,Alexander Ross - Goodbye Bolero,418.816757
+valid,Clara Berry And Wooldog - Waltz For My Victims,175.430317
+valid,Fergessen - Nos Palpitants,198.410703
+valid,James May - On The Line,256.272313
+valid,Johnny Lokke - Promises & Lies,286.0
+valid,Leaf - Summerghost,232.0
+valid,Meaxic - Take A Step,282.714308
+valid,Patrick Talbot - A Reason To Leave,259.745533
+valid,Skelpolu - Human Mistakes,324.685714
+valid,Traffic Experiment - Sirens,421.459433
+valid,Triviul - Angelsaint,236.899229
+valid,Young Griffo - Pennies,277.994467
+test,AM Contra - Heart Peripheral,210.10576
+test,Al James - Schoolboy Facination,200.52678
+test,Angels In Amplifiers - I'm Alright,179.593741
+test,Arise - Run Run Run,219.392857
+test,BKS - Bulldozer,337.040181
+test,BKS - Too Much,220.124989
+test,Ben Carrigan - We'll Talk About It All Tonight,254.910703
+test,Bobby Nobody - Stitch Up,221.25
+test,Buitraker - Revo X,275.825896
+test,Carlos Gonzalez - A Place For Us,250.218753
+test,Cristina Vane - So Easy,254.133923
+test,Detsky Sad - Walkie Talkie,190.482132
+test,Enda Reilly - Cur An Long Ag Seol,186.995533
+test,Forkupines - Semantics,273.58483
+test,Georgia Wonder - Siren,430.375011
+test,Girls Under Glass - We Feel Alright,317.281247
+test,Hollow Ground - Ill Fate,141.674104
+test,James Elder & Mark M Thompson - The English Actor,205.47322
+test,Juliet's Rescue - Heartbeats,267.651791
+test,Little Chicago's Finest - My Own,281.61161
+test,Louis Cressy Band - Good Time,292.821429
+test,Lyndsey Ollard - Catching Up,227.428571
+test,M.E.R.C. Music - Knockout,270.0
+test,Moosmusic - Big Dummy Shake,198.857143
+test,Motor Tapes - Shore,246.72322
+test,Mu - Too Bright,272.16517
+test,Nerve 9 - Pray For The Rain,343.714286
+test,PR - Happy Daze,162.702222
+test,PR - Oh No,76.19449
+test,Punkdisco - Oral Hygiene,221.598209
+test,Raft Monk - Tiring,212.245533
+test,Sambasevam Shanmugam - Kaathaadi,317.879456
+test,Secretariat - Borderline,286.845624
+test,Secretariat - Over The Top,251.095873
+test,Side Effects Project - Sing With Me,243.683039
+test,Signe Jakobsen - What Have You Done To Me,177.397324
+test,Skelpolu - Resurrection,395.662925
+test,Speak Softly - Broken Man,253.160181
+test,Speak Softly - Like Horses,312.666667
+test,The Doppler Shift - Atrophy,331.441973
+test,The Easton Ellises (Baumi) - SDRNR,234.684082
+test,The Easton Ellises - Falcon 69,246.990658
+test,The Long Wait - Dark Horses,305.72093
+test,The Mountaineering Club - Mallory,244.459819
+test,The Sunshine Garcia Band - For I Am The Moon,320.296667
+test,Timboz - Pony,253.04873
+test,Tom McKenzie - Directions,175.852676
+test,Triviul feat. The Fiend - Widow,235.109683
+test,We Fell From The Sky - Not You,207.897324
+test,Zeno - Signs,234.383923

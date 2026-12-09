@@ -1,0 +1,11 @@
+torch>=2.1
+demucs==4.1.0
+openunmix
+musdb>=0.4.0
+museval>=0.4.1
+soundfile
+numpy
+pandas
+matplotlib
+scipy
+praat-parselmouth

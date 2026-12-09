@@ -1,0 +1,8 @@
+,vocals_SDR,vocals_SDR,vocals_SIR,vocals_SIR,vocals_SAR,vocals_SAR,accompaniment_SDR,accompaniment_SDR,vocals_LSD_0-8k,vocals_LSD_0-8k,vocals_LSD_8-16k,vocals_LSD_8-16k,vocals_LSD_16-22k,vocals_LSD_16-22k,RPA_10c,RPA_10c,RPA_50c,RPA_50c,median_cents_error,median_cents_error
+,median,std,median,std,median,std,median,std,median,std,median,std,median,std,median,std,median,std,median,std
+system,,,,,,,,,,,,,,,,,,,,
+RPCA,-0.852,9.749,-0.804,8.622,2.535,2.382,3.714,1.736,18.053,3.069,11.356,2.989,5.247,2.924,0.346,0.127,0.404,0.131,99.145,426.502
+Open-Unmix,6.235,4.281,15.162,9.988,6.412,2.845,12.561,4.359,11.388,3.304,8.93,2.455,3.381,3.102,0.619,0.188,0.737,0.197,3.634,200.842
+HT Demucs (pretrained),8.999,3.94,19.085,5.465,8.734,3.684,15.123,4.211,8.612,2.144,5.491,1.715,2.407,1.593,0.733,0.165,0.835,0.149,1.792,4.173
+FT-A: L1 only (ep 12),8.986,4.031,19.111,5.768,8.799,3.582,14.972,4.148,8.474,2.12,5.389,1.706,2.343,1.55,0.731,0.172,0.844,0.157,1.824,5.67
+"FT-C2: L1 + HF-STFT (ep 12, exploratory)",8.788,3.934,17.326,8.021,8.972,3.268,14.886,3.494,7.697,1.576,4.933,1.499,2.275,1.352,0.733,0.156,0.844,0.13,1.89,41.809
